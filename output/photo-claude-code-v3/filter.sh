@@ -4,8 +4,11 @@
 # posterized tones, ink-carved edges, aged parchment palette, woodgrain texture.
 set -e
 
-INPUT="${1:-inputs/chart.avif}"
-OUTPUT="$(dirname "$0")/output.webp"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PROJECT_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
+DEFAULT_INPUT="$PROJECT_ROOT/inputs/photo.avif"
+INPUT="${1:-$DEFAULT_INPUT}"
+OUTPUT="$SCRIPT_DIR/output.webp"
 TMP=$(mktemp /tmp/woodblock_XXXXXX.png)
 
 ffmpeg -y -i "$INPUT" "$TMP" 2>/dev/null

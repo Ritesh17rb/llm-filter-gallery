@@ -3,8 +3,11 @@
 # Converts the chart into a dark technical schematic with glowing cyan edges.
 set -e
 
-INPUT="${1:-inputs/chart.avif}"
-OUTPUT="$(dirname "$0")/output.webp"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+PROJECT_ROOT="$(cd "$SCRIPT_DIR/../.." && pwd)"
+DEFAULT_INPUT="$PROJECT_ROOT/inputs/photo.avif"
+INPUT="${1:-$DEFAULT_INPUT}"
+OUTPUT="$SCRIPT_DIR/output.webp"
 TMP=$(mktemp /tmp/neon_blueprint_XXXXXX.png)
 
 # Step 1: Convert AVIF to PNG using ffmpeg

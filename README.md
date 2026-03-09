@@ -1,8 +1,29 @@
 # Image Filters Discovery with LLMs
 
-## Install Fred's ImageMagick Scripts and GMIC
+## Quick Setup
 
-Install these tools however you like. I used:
+The committed filters in this repo require:
+
+- `ffmpeg` available on `PATH`
+- Python 3 with the packages in `requirements.txt`
+
+Install the Python dependencies with:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+Then you can run a filter directly, for example:
+
+```bash
+bash output/photo-claude-code-v26/filter.sh inputs/photo.avif
+```
+
+Each filter writes its rendered result to `output.webp` inside that filter's output folder.
+
+## Optional Tooling For Further Exploration
+
+These tools are not required to run the committed gallery outputs, but they were part of the broader exploration workflow:
 
 ```bash
 # Install ImageMagick

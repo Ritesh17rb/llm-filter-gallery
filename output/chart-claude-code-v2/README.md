@@ -20,6 +20,7 @@ Applied to a data chart, it:
 This filter demonstrates how re-encoding the same data through a different visual
 channel (hue rather than shape) can radically change how the information is felt.
 
+
 ## Technique
 
 Multi-step recipe using Python + PIL + NumPy:

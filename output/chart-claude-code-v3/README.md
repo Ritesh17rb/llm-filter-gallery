@@ -28,6 +28,7 @@ medium imposes simplification. This filter maps that process onto a data chart:
 The result is meditative and tactile: a data visualization that looks like it
 could hang in a museum alongside Hokusai.
 
+
 ## Technique
 
 Multi-step recipe using Python + PIL + NumPy:

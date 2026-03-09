@@ -18,6 +18,7 @@ The result makes data-ink relationships *spatial* — you see the skeleton of th
 not its surface. Dense regions glow brighter; sparse regions recede into darkness.
 It's a filter that reveals topology.
 
+
 ## Technique
 
 Multi-step recipe using Python + PIL + numpy:
